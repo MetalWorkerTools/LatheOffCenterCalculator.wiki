@@ -1,1 +1,1 @@
-[GitHub](http://github.com)
+[Version Information](https://github.com/MetalWorkerTools/LatheOffCenterCalculator/wiki/Version-Information:)

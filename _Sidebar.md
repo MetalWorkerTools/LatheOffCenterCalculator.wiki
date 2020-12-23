@@ -1,2 +1,2 @@
 [Home](https://github.com/MetalWorkerTools/LatheOffCenterCalculator/wiki)  
-[Version History](https://github.com/MetalWorkerTools/LatheOffCenterCalculator/wiki/Version-Information:)
+[Version Information](https://github.com/MetalWorkerTools/LatheOffCenterCalculator/wiki/Version-Information:)

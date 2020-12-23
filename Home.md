@@ -10,7 +10,7 @@ New in this version:
 
 
 
-## Use **"Issues"** to report a bug or request a feature
+## Use [**"Issues"**](https://github.com/MetalWorkerTools/LatheOffCenterCalculator/issues) to report a bug or request a feature
 
 Thinking about CNC a lathe or rotary table, checkout CNCL & CNCR available from the Microsoft Store.
 

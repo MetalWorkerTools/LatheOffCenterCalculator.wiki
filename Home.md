@@ -16,12 +16,7 @@ A Free Windows 10 App for calculating dimensions of spacer(s), needed for off ce
 <p>&nbsp;</p> 
 
 Thinking about CNC a lathe or rotary table, checkout [CNCL](https://www.microsoft.com/store/apps/9P42TB5T697H) & [CNCR](https://www.microsoft.com/store/apps/9N7HPG47XK0G) available from the Microsoft Store.  
-<p>&nbsp;</p> 
 
-## Screen Shots
-![Alt Text](https://github.com/MetalWorkerTools/LatheOffCenterCalculator/blob/main/1%20Spacer.PNG)
-![Alt Text](https://github.com/MetalWorkerTools/LatheOffCenterCalculator/blob/main/2%20Spacer.PNG)  
-![Alt Text](https://github.com/MetalWorkerTools/LatheOffCenterCalculator/blob/main/Flat.PNG)
 
 
 

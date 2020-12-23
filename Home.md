@@ -1,14 +1,7 @@
-# Version Information:
 
-## Release 1.1.18 Dec 2020
-* Added a calculated turning diameter, based on the Diameter and the Offset.
+Lathe Off Center Calculator is a Free Windows 10 App for calculating dimensions of spacer(s) needed for off center turning on a lathe. One spacer, two spacers or a "flat"can be selected for calculation. The app is optimized for touch screens.
 
-## Release 1.1.5 Mar 2019
-* Added Offset calculation for a given spacer
-* Added support for running on ARM
+Use **Issues** for bug reporting or feature requests.
 
-## Release 1.1.1 Apr 2019
-* Changed link to the support site
+Thinking about CNC a lathe or rotary table, checkout CNCL & CNCR available from the Microsoft Store.
 
-## 05 Nov 2017
-The first public release.

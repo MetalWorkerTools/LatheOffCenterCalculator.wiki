@@ -1,5 +1,3 @@
-# Version Information:
-
 ## Release 1.1.18 Dec 2020
 * Added a calculated turning diameter, based on the Diameter and the Offset.
 

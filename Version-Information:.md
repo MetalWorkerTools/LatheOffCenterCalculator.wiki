@@ -1,3 +1,6 @@
+## 1.1.19 Dec 2020
+* Changed the support site to GitHub.
+
 ## 1.1.18 Dec 2020
 * Added a calculated turning diameter, based on the Diameter and the Offset.
 
